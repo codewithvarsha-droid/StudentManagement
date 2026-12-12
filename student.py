@@ -9,3 +9,6 @@ def show_students():
 
 def average_mark():
     return sum(s["mark"] for s in students) / len(students)
+
+def count_students():
+    return len(students)
