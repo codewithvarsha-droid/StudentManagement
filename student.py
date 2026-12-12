@@ -12,3 +12,6 @@ def average_mark():
 
 def count_students():
     return len(students)
+
+def highest_mark():
+    return max(s["mark"] for s in students)
