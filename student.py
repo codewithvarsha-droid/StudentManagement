@@ -6,3 +6,6 @@ def add_student(name, mark):
 def show_students():
     for s in students:
         print(s["name"], "-", s["mark"])
+
+def average_mark():
+    return sum(s["mark"] for s in students) / len(students)
